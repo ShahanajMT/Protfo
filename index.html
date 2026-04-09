@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Premium Full Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of a high-performance Full Stack Developer specializing in React, Node.js, and Cloud Architecture." />
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div id="app">
+    <nav id="navbar" class="glass">
+      <div class="container">
+        <a href="#" class="logo">Dev<span>Folio</span></a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact" class="btn-primary">Hire Me</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero">
+        <div class="hero-bg">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="blob blob-3"></div>
+        </div>
+        <div class="container hero-content">
+          <h1 class="reveal-text">Hi, I'm <br><span class="gradient-text">Your Name</span></h1>
+          <h2 class="hero-role reveal">Full Stack Developer</h2>
+          <p class="hero-subtitle reveal">Architecting high-performance digital solutions with technical precision and
+            creative flair.</p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn-primary">Explore My Work</a>
+            <a href="CV.pdf" download class="btn-secondary"><i class="fas fa-file-pdf"></i> Download CV</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="browser-mockup">
+            <div class="browser-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <img id="hero-web-preview" src="./assets/healthcare.png" alt="Healthcare App Mockup" />
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about">
+        <div class="container">
+          <div class="section-title">
+            <h2>About Me</h2>
+            <div class="line"></div>
+          </div>
+          <div class="about-grid">
+            <div class="about-image reveal-on-scroll">
+              <div class="image-frame">
+                <img src="./assets/profile.jpg" alt="Your Name" class="profile-photo">
+              </div>
+            </div>
+            <div class="about-text">
+              <p>I am a Full Stack Developer with a passion for building scalable web applications and solving complex
+                technical challenges. I thrive at the intersection of design and engineering, ensuring every project I
+                touch is both beautiful and functional.</p>
+              <div class="stats">
+                <div class="stat-item">
+                  <span class="stat-num">5+</span>
+                  <span class="stat-label">Years of Experience</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-num">30+</span>
+                  <span class="stat-label">Projects Completed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-title text-center">
+            <h2>Core Expertise</h2>
+            <div class="line mx-auto"></div>
+          </div>
+          <div class="skills-container">
+            <div class="skill-category glass reveal-on-scroll">
+              <h3>Frontend</h3>
+              <div class="skill-tags">
+                <span class="tag">React</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Tailwind CSS</span>
+              </div>
+            </div>
+            <div class="skill-category glass reveal-on-scroll">
+              <h3>Backend</h3>
+              <div class="skill-tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">Python</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+              </div>
+            </div>
+            <div class="skill-category glass reveal-on-scroll">
+              <h3>Tools & Cloud</h3>
+              <div class="skill-tags">
+                <span class="tag">Docker</span>
+                <span class="tag">AWS</span>
+                <span class="tag">Git</span>
+                <span class="tag">CI/CD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-title">
+            <h2>Featured Projects</h2>
+            <div class="line"></div>
+          </div>
+            <div class="projects-grid">
+              <!-- Healthcare Project -->
+              <div class="project-card glass reveal-on-scroll">
+                <div class="project-image">
+                  <img id="project-healthcare-img" src="./assets/healthcare.png" alt="Doctosmart Clinic App" />
+                </div>
+                <div class="project-info">
+                  <h3>Doctosmart</h3>
+                  <p>AI-interpreted Clinic Management Software designed to unify medical practice operations and patient records.</p>
+                  <div class="project-tags">
+                    <span class="tag-small">Healthcare</span>
+                    <span class="tag-small">AI</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="#" class="btn-project primary">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                    <a href="#" class="btn-project ghost"><i class="fab fa-github"></i> Source</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Educational Project -->
+              <div class="project-card glass reveal-on-scroll">
+                <div class="project-image">
+                  <img id="project-edu-img" src="./assets/education.png" alt="Luminar LMS" />
+                </div>
+                <div class="project-info">
+                  <h3>Luminar LMS</h3>
+                  <p>Kerala's leading software training platform featuring interactive learning paths and placement tracking.</p>
+                  <div class="project-tags">
+                    <span class="tag-small">EdTech</span>
+                    <span class="tag-small">React</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="#" class="btn-project primary">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                    <a href="#" class="btn-project ghost"><i class="fab fa-github"></i> Source</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Jaguar IoT Project -->
+              <div class="project-card glass reveal-on-scroll">
+                <div class="project-image">
+                  <img id="project-jaguar-img" src="./assets/jaguar.png" alt="Jaguar Home Automation" />
+                </div>
+                <div class="project-info">
+                  <h3>Jaguar Home Pro</h3>
+                  <p>Luxury IoT ecosystem providing seamless home automation and security for premium Jaguar properties.</p>
+                  <div class="project-tags">
+                    <span class="tag-small">IoT</span>
+                    <span class="tag-small">Mobile</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="#" class="btn-project primary">Live Demo <i class="fas fa-external-link-alt"></i></a>
+                    <a href="#" class="btn-project ghost"><i class="fab fa-github"></i> Source</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <div class="container">
+          <div class="contact-card glass">
+            <div class="contact-header">
+              <h2>Let's Build Something</h2>
+              <p>Have an ambitious project in mind? Let's connect and discuss how we can bring it to reality.</p>
+            </div>
+            <form id="contact-form">
+              <div class="form-grid">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+              </div>
+              <textarea placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn-primary">Send Secure Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Advanced Footer Hub -->
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="logo">Dev<span>Folio</span></span>
+            <p>Crafting premium digital experiences through full-stack excellence.</p>
+          </div>
+          <div class="footer-contact">
+            <h4>Get In Touch</h4>
+            <div class="footer-links">
+              <a href="mailto:your.email@example.com" class="footer-link">
+                <i class="fas fa-envelope"></i> your.email@example.com
+              </a>
+              <a href="https://linkedin.com/in/yourprofile" target="_blank" class="footer-link">
+                <i class="fab fa-linkedin"></i> LinkedIn Profile
+              </a>
+              <a href="https://wa.me/yournumber" target="_blank" class="footer-link">
+                <i class="fab fa-whatsapp"></i> WhatsApp Me
+              </a>
+            </div>
+          </div>
+          <div class="footer-actions">
+            <h4>Quick Actions</h4>
+            <a href="CV.pdf" download class="btn-cv-alt"><i class="fas fa-file-pdf"></i> Get My CV</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
